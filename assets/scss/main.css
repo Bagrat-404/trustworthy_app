@@ -1,0 +1,15 @@
+body aside {
+  padding: 30px 125px 0 40px;
+  background: #394508;
+  max-width: 520px;
+  width: 100%;
+  height: 100%;
+}
+body aside header div.logo-wrap {
+  display: flex;
+  gap: 20px;
+}
+body aside header p.logo {
+  font-size: 16px;
+  color: #ffffff;
+}/*# sourceMappingURL=main.css.map */

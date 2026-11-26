@@ -1,0 +1,46 @@
+// ===========================================
+// variables
+// ===========================================
+
+// font-sizes
+$header_1: 36px;
+$header_2: 28px;
+$header_3: 20px;
+$paragraph: 16px;
+$link: 12px;
+
+// colors
+$color_1: #394508;
+$color_2: #ffffff;
+$color_3: #d2fd9c;
+$color_4: #619111;
+$color_5: #77912a;
+$color_6: #5d5d5d;
+$color_7: #000000;
+
+// other
+$font: "Manrope", system-ui, sans-serif;
+$radius: 4px;
+$aside-width: 520px;  
+
+body {
+  aside {
+    padding: 30px 125px 0 40px;
+    background: $color_1;
+    max-width: 520px;
+    width: 100%;
+    height: 100%;
+
+    header {
+      div.logo-wrap {
+        display: flex;
+        gap: 20px;
+      }
+
+      p.logo {
+        font-size: $paragraph;
+        color: $color_2;
+      }
+    }
+  }
+}
